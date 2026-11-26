@@ -1,0 +1,52 @@
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border: 2px solid currentColor;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+/* Sea rating (dark panel background). Better → more orange. */
+.classico {
+  background: var(--orange);
+  border-color: var(--paper);
+  color: var(--ink);
+}
+
+.bom {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--ink);
+}
+
+.surfavel {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--ink);
+}
+
+.mexido {
+  background: transparent;
+  border-color: var(--paper);
+  color: var(--paper);
+}
+
+.flat {
+  background: var(--blue-light);
+  border-color: var(--blue-light);
+  color: var(--paper);
+}
+
+.grande {
+  background: transparent;
+  border-color: var(--orange);
+  color: var(--orange);
+}
+
+.empty {
+  color: var(--paper);
+  opacity: 0.6;
+}

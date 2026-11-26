@@ -1,0 +1,58 @@
+.ticker {
+  background: var(--ink);
+  color: var(--orange);
+  border-bottom: var(--line);
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 40s linear infinite;
+}
+
+/* Pause on hover so people can read it */
+.ticker:hover .track {
+  animation-play-state: paused;
+}
+
+.group {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.group li {
+  padding-block: 0.6rem;
+}
+
+.sep {
+  display: inline-block;
+  padding-inline: 1.25rem;
+  color: var(--paper);
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Reduced motion: static strip that can be scrolled */
+@media (prefers-reduced-motion: reduce) {
+  .ticker {
+    overflow-x: auto;
+  }
+  .track {
+    animation: none;
+  }
+}
